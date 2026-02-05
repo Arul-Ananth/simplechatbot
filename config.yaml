@@ -1,0 +1,3 @@
+﻿# Simple local config for Ollama + CrewAI
+ollama_base_url: "http://localhost:11434"
+model: "ollama/llama3.1"
